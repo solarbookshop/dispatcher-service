@@ -6,7 +6,7 @@ plugins {
 
 group = "com.solarbookshop"
 version = "0.0.1-SNAPSHOT"
-description = "dispatcher-service"
+description = "Functionality for dispatching orders"
 
 java {
     toolchain {
