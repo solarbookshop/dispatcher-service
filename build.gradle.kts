@@ -22,6 +22,7 @@ extra["springCloudVersion"] = "2025.1.0"
 
 dependencies {
     implementation("org.springframework.cloud:spring-cloud-stream-binder-rabbit")
+    implementation("org.springframework.cloud:spring-cloud-starter-config")
     testImplementation("org.springframework.cloud:spring-cloud-stream-test-binder")
     testImplementation("io.projectreactor:reactor-test")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
@@ -35,4 +36,10 @@ dependencyManagement {
 
 tasks.withType<Test> {
     useJUnitPlatform()
+}
+
+tasks.bootBuildImage {
+    builder.set("paketobuildpacks/builder-noble-java-tiny:latest")
+    imageName.set(project.name)
+    environment.set(mapOf("BP_JVM_VERSION" to "25"))
 }
