@@ -2,6 +2,9 @@
 
 This application provides the functionality for dispatching orders.
 
+![event-broker-diagram](/event-broker.svg)
+> [Order Service](https://github.com/solarbookshop/order-service) and Dispatcher Service communicate asynchronously and indirectly by producing and consuming events that are collected and distributed by an event broker (RabbitMQ).
+
 ## Useful Commands
 
 | Gradle Command             | Description                                   |
