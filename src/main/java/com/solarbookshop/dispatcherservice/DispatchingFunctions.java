@@ -14,7 +14,7 @@ public class DispatchingFunctions {
   @Bean
   public Function<OrderAcceptedMessage, Long> pack() {
     return orderAcceptedMessage -> {
-      log.info("The order with id {} has been packed.", orderAcceptedMessage.orderId());
+      log.info("📦 The order with id {} has been packed.", orderAcceptedMessage.orderId());
       return orderAcceptedMessage.orderId();
     };
   }
@@ -22,7 +22,7 @@ public class DispatchingFunctions {
   @Bean
   Function<Flux<Long>, Flux<OrderDispatchedMessage>> label() {
     return orderFlux -> orderFlux.map( orderId -> {
-      log.info("The order with id {} has been labelled.", orderId);
+      log.info("🏷️ The order with id {} has been labelled.", orderId);
       return new OrderDispatchedMessage(orderId);
     });
   }
