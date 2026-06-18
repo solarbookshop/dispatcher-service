@@ -23,8 +23,10 @@ spring:
         packlabel-in-0:
           destination: order-accepted
           group: ${spring.application.name}
+          content-type: application/json
         packlabel-out-0:
           destination: order-dispatched
+          content-type: application/json
   rabbitmq:
     host: localhost
     port: 5672
