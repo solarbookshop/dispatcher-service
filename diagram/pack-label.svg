@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 310" width="100%" height="100%" style="max-width: 100%; height: auto;" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <!-- Sharp, clean arrowhead marker -->
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 Z" fill="#111111" />
+    </marker>
+  </defs>
+
+  <!-- Clean background card to ensure readability on both dark/light modes -->
+  <rect width="1050" height="310" fill="#ffffff" rx="8" />
+
+  <!-- Main Title -->
+  <text x="525" y="35" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#111111">Function composition (overview)</text>
+
+  <!-- Left Box: Order Accepted -->
+  <rect x="30" y="110" width="170" height="75" fill="#ffffff" stroke="#111111" stroke-width="1.5" />
+  <text x="115" y="141" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="500" text-anchor="middle" fill="#111111">
+    <tspan x="115" dy="0">Order</tspan>
+    <tspan x="115" dy="21">accepted</tspan>
+  </text>
+
+  <!-- Arrow 1: Input to Dispatcher Service -->
+  <line x1="201" y1="147.5" x2="326" y2="147.5" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow)" />
+
+  <!-- Dashed Box: Dispatcher Service Boundary -->
+  <rect x="255" y="55" width="540" height="145" fill="none" stroke="#111111" stroke-width="1.5" stroke-dasharray="6,4" />
+  <text x="525" y="85" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#111111">Dispatcher Service</text>
+
+  <!-- First Parallelogram: pack() -->
+  <polygon points="340,110 475,110 450,185 315,185" fill="#ffffff" stroke="#111111" stroke-width="1.5" />
+  <text x="395" y="153" font-family="system-ui, -apple-system, sans-serif" font-size="17" text-anchor="middle" fill="#111111">pack()</text>
+
+  <!-- Arrow 2: pack() to label() -->
+  <line x1="464" y1="147.5" x2="586" y2="147.5" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow)" />
+
+  <!-- Second Parallelogram: label() -->
+  <polygon points="600,110 735,110 710,185 575,185" fill="#ffffff" stroke="#111111" stroke-width="1.5" />
+  <text x="655" y="153" font-family="system-ui, -apple-system, sans-serif" font-size="17" text-anchor="middle" fill="#111111">label()</text>
+
+  <!-- Arrow 3: Dispatcher Service to Output -->
+  <line x1="724" y1="147.5" x2="849" y2="147.5" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow)" />
+
+  <!-- Right Box: Order Dispatched -->
+  <rect x="850" y="110" width="170" height="75" fill="#ffffff" stroke="#111111" stroke-width="1.5" />
+  <text x="935" y="141" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="500" text-anchor="middle" fill="#111111">
+    <tspan x="935" dy="0">Order</tspan>
+    <tspan x="935" dy="21">dispatched</tspan>
+  </text>
+
+  <!-- Curly Brace 1: Input Data -->
+  <path d="M 15,215 Q 15,225 25,225 L 100,225 Q 115,225 115,235 Q 115,225 130,225 L 205,225 Q 215,225 215,215" fill="none" stroke="#111111" stroke-width="1.5" stroke-linecap="round" />
+  <text x="115" y="272" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#111111">Input data</text>
+
+  <!-- Curly Brace 2: Data Processing -->
+  <path d="M 240,215 Q 240,225 250,225 L 510,225 Q 525,225 525,235 Q 525,225 540,225 L 800,225 Q 810,225 810,215" fill="none" stroke="#111111" stroke-width="1.5" stroke-linecap="round" />
+  <text x="525" y="294" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#111111">Data processing</text>
+
+  <!-- Curly Brace 3: Output Data -->
+  <path d="M 835,215 Q 835,225 845,225 L 920,225 Q 935,225 935,235 Q 935,225 950,225 L 1025,225 Q 1035,225 1035,215" fill="none" stroke="#111111" stroke-width="1.5" stroke-linecap="round" />
+  <text x="935" y="272" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#111111">Output data</text>
+</svg>

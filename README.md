@@ -2,8 +2,14 @@
 
 This application provides the functionality for dispatching orders.
 
-![event-broker-diagram](/event-broker.svg)
+![event-broker-diagram](/diagram/event-broker.svg)
 > [Order Service](https://github.com/solarbookshop/order-service) and Dispatcher Service communicate asynchronously and indirectly by producing and consuming events that are collected and distributed by an event broker (RabbitMQ).
+
+![pack-label-functions](/diagram/pack-label.svg)
+> The business logic for Dispatcher Service is implemented as a composition of two functions: pack and label.
+
+![function-composition](/diagram/fun-composition.svg)
+> You can combine functions with different input and output types and mix imperative and reactive types as well. Spring Cloud Function will transparently handle any type conversion.
 
 ## Useful Commands
 

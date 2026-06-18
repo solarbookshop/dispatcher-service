@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="100%" height="100%" style="background-color: #ffffff;">
+  <defs>
+    <style>
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-size: 21px;
+        font-weight: 700;
+        fill: #111111;
+        letter-spacing: -0.2px;
+      }
+      .block-title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-size: 16.5px;
+        font-weight: 600;
+        fill: #222222;
+      }
+      .box-text {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        fill: #111111;
+      }
+      .box-text-small {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-size: 13.5px;
+        font-weight: 500;
+        fill: #111111;
+      }
+    </style>
+  </defs>
+
+  <!-- Title of the Diagram -->
+  <text x="480" y="35" class="title" text-anchor="middle">Function composition (details)</text>
+
+  <!-- Pack() Functional Block Grey Container -->
+  <rect x="114" y="65" width="240" height="150" fill="#E2E2E2" stroke="#5F5F5F" stroke-width="1.2" />
+
+  <!-- Label() Functional Block Grey Container -->
+  <rect x="602" y="65" width="240" height="150" fill="#E2E2E2" stroke="#5F5F5F" stroke-width="1.2" />
+
+  <!-- Connection Arrow (Sharp and Precise) -->
+  <g>
+    <line x1="422" y1="140" x2="525" y2="140" stroke="#000000" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M 523,136.5 L 533,140 L 523,143.5 Z" fill="#000000" stroke="#000000" stroke-width="1" stroke-linejoin="round" />
+  </g>
+
+  <!-- Overlapping Box 1: OrderAccepted Message -->
+  <rect x="46" y="102" width="136" height="76" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+
+  <!-- Overlapping Box 2: Long -->
+  <rect x="286" y="102" width="136" height="76" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+
+  <!-- Overlapping Box 3: Flux<Long> -->
+  <rect x="534" y="102" width="136" height="76" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+
+  <!-- Overlapping Box 4: Flux<Order Dispatched Message> (Slightly wider for multi-line layout balance) -->
+  <rect x="770" y="102" width="144" height="76" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+
+  <!-- Central Labels of the Functional Blocks -->
+  <text x="234" y="146" class="block-title" text-anchor="middle">Pack()</text>
+  <text x="722" y="146" class="block-title" text-anchor="middle">Label()</text>
+
+  <!-- Texts inside Overlapping Boxes (Robustly positioned with absolute coordinates) -->
+  <!-- Box 1 Text: OrderAccepted Message (2 lines) -->
+  <text class="box-text" text-anchor="middle">
+    <tspan x="114" y="135">OrderAccepted</tspan>
+    <tspan x="114" y="153">Message</tspan>
+  </text>
+
+  <!-- Box 2 Text: Long (1 line) -->
+  <text x="354" y="145" class="box-text" text-anchor="middle">Long</text>
+
+  <!-- Box 3 Text: Flux<Long> (1 line) -->
+  <text x="602" y="145" class="box-text" text-anchor="middle">Flux&lt;Long&gt;</text>
+
+  <!-- Box 4 Text: Flux<Order Dispatched Message> (3 lines) -->
+  <text class="box-text-small" text-anchor="middle">
+    <tspan x="842" y="128">Flux&lt;Order</tspan>
+    <tspan x="842" y="145">Dispatched</tspan>
+    <tspan x="842" y="162">Message&gt;</tspan>
+  </text>
+</svg>
