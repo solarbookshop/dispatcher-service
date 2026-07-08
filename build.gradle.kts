@@ -21,8 +21,10 @@ repositories {
 extra["springCloudVersion"] = "2025.1.2"
 
 dependencies {
+  implementation("org.springframework.boot:spring-boot-starter-actuator")
   implementation("org.springframework.cloud:spring-cloud-stream-binder-rabbit")
   implementation("org.springframework.cloud:spring-cloud-starter-config")
+  testImplementation("org.springframework.boot:spring-boot-starter-actuator-test")
   testImplementation("org.springframework.cloud:spring-cloud-stream-test-binder")
   testImplementation("io.projectreactor:reactor-test")
   testRuntimeOnly("org.junit.platform:junit-platform-launcher")
