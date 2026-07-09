@@ -35,17 +35,27 @@ spring:
     password: secret
     connection-timeout: 5s
 
+info:
+  system: Solar Bookshop Dispatcher Service
+
 management:
   endpoints:
     web:
       exposure:
-        include: health, prometheus
+        include: bindings, configprops, env, functions, health, heapdump, info, loggers, mappings, prometheus
   endpoint:
     health:
       show-details: always
       show-components: always
       probes:
         enabled: true
+  info:
+    env:
+      enabled: true
+    java:
+      enabled: true
+    os:
+      enabled: true
   metrics:
     tags:
       application: ${spring.application.name}
