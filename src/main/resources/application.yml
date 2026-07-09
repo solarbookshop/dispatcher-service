@@ -1,5 +1,6 @@
 server:
   port: 9003
+
 spring:
   application:
     name: dispatcher-service
@@ -33,6 +34,7 @@ spring:
     username: user
     password: secret
     connection-timeout: 5s
+
 management:
   endpoints:
     web:
@@ -47,3 +49,8 @@ management:
   metrics:
     tags:
       application: ${spring.application.name}
+
+logging:
+  pattern:
+    correlation: "[${spring.application.name:},%X{traceId:-},%X{spanId:-}] "
+  include-application-name: false

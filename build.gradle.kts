@@ -24,9 +24,11 @@ dependencies {
   implementation("org.springframework.boot:spring-boot-starter-actuator")
   implementation("org.springframework.cloud:spring-cloud-stream-binder-rabbit")
   implementation("org.springframework.cloud:spring-cloud-starter-config")
+  implementation("org.springframework.boot:spring-boot-starter-opentelemetry")
   runtimeOnly("io.micrometer:micrometer-registry-prometheus")
   testImplementation("org.springframework.boot:spring-boot-starter-actuator-test")
   testImplementation("org.springframework.cloud:spring-cloud-stream-test-binder")
+  testImplementation("org.springframework.boot:spring-boot-starter-opentelemetry-test")
   testImplementation("io.projectreactor:reactor-test")
   testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
